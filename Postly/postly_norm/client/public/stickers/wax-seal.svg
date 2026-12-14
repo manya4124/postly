@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <path d="M40 6C49 6 56 10 62 15C68 20 73 29 73 40C73 51 67 61 59 67C52 73 43 75 34 73C23 71 13 65 9 54C5 44 7 31 14 21C21 11 30 6 40 6Z" fill="#9e3b33" />
+  <circle cx="40" cy="40" r="22" stroke="#d99b84" stroke-width="1.5" opacity="0.55" />
+  <text x="40" y="46" text-anchor="middle" fill="#f7e8d8" font-family="Georgia, serif" font-style="italic" font-size="22">P</text>
+</svg>
